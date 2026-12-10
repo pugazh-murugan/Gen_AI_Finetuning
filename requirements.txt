@@ -1,0 +1,13 @@
+torch
+transformers>=4.56
+datasets
+peft
+accelerate
+bitsandbytes; platform_system != "Darwin"
+evaluate
+rouge_score
+matplotlib
+fastapi
+uvicorn
+pydantic
+huggingface_hub
